@@ -75,6 +75,7 @@
 - nacos-client-2.x  
 - netty-socketio
 - netty-http-4.1.x
+- camel-netty-http-3.18.x
 - nutz-http-1.x
 - nutz-mvc-annotation-1.x
 - okhttp-3.x

@@ -29,6 +29,7 @@ So only released in `/optional-plugins` or `/bootstrap-plugins`, copy to `/plugi
 * Plugin for Spring 6.x and RestTemplate 6.x are in the optional plugin folder. Spring 6 requires Java 17 but SkyWalking is still compatible with Java 8. So, we put it in the optional plugin folder.
 * Plugin of nacos-client 2.x lib in optional plugin folder. The reason is many business irrelevant traces are generated, which cause extra payload to agents and backends, also spend more CPU, memory and network.
 * Plugin of netty-http 4.1.x lib in optional plugin folder. The reason is some frameworks use Netty HTTP as kernel, which could double the unnecessary spans and create incorrect RPC relative metrics.
+* Plugin of Camel netty-http 3.18.x component in optional plugin folder. Please only activate this plugin when you use the Camel netty-http component as an HTTP server.
 
 ### Notice due to Licence Restrictions
 These plugins can't be provided in Apache release because of Oracle and Resin Licenses.
